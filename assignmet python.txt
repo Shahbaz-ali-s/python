@@ -1,0 +1,44 @@
+English = int(input("English marks: "))
+maths = int(input("Maths marks: "))
+science = int(input("Science marks: "))
+urdu = int(input("Urdu marks: "))
+sindhi = int(input("Sindhi marks: "))
+
+obtain = English + maths + science + urdu + sindhi
+print("Total Marks:", obtain)
+
+per = obtain / 1100 * 100
+print("Percentage:", per)
+
+if per >= 80 and per <= 100:
+    print("A1 Grade")
+elif per >= 70 and per < 80:
+    print("A Grade")
+elif per >= 60 and per < 70:
+    print("B Grade")
+elif per >= 50 and per < 60:
+    print("C Grade")
+else:
+    print("Fail")
+
+
+
+
+input1 = int(input("first value: "))
+input2 = int(input("second value: "))
+operation = input("operation / + - * : ")
+
+if operation == '+':
+    print(input1 + input2)
+     
+elif  operation == '-':
+    print(input1 - input2)
+    
+elif  operation == 'x':
+    print(input1 * input2)
+    
+elif  operation == '/':
+    print(input1 / input2)
+
+else:
+    print("calculation")
